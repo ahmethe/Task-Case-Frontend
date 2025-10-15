@@ -39,7 +39,6 @@ It connects directly to the ASP.NET Core Web API backend (TaskCase.WebAPI) and s
 ## Project Structure
 ```text
 taskcase-frontend/
- ┣ public/
  ┣ src/
  ┃ ┣ App.jsx
  ┃ ┗ main.jsx
